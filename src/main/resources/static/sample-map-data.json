@@ -1,0 +1,42 @@
+[
+  {
+    "namasteCode": "N001",
+    "namasteTerm": "Hridaya Roga",
+    "tm2Code": "TM2-001",
+    "tm2Term": "Heart Disease",
+    "icd11Code": "BA00",
+    "icd11Term": "Ischaemic heart diseases"
+  },
+  {
+    "namasteCode": "N002",
+    "namasteTerm": "Rakta Chapa Vriddhi",
+    "tm2Code": "TM2-002",
+    "tm2Term": "Hypertension",
+    "icd11Code": "BA00.Z",
+    "icd11Term": "Hypertensive diseases"
+  },
+  {
+    "namasteCode": "N003",
+    "namasteTerm": "Hridaya Gati Vaikrita",
+    "tm2Code": "TM2-003",
+    "tm2Term": "Cardiac Arrhythmia",
+    "icd11Code": "BC9Z",
+    "icd11Term": "Cardiac arrhythmias"
+  },
+  {
+    "namasteCode": "N004",
+    "namasteTerm": "Shwas Roga",
+    "tm2Code": "TM2-004",
+    "tm2Term": "Respiratory Disorder",
+    "icd11Code": "CA20",
+    "icd11Term": "Asthma"
+  },
+  {
+    "namasteCode": "N005",
+    "namasteTerm": "Kasa",
+    "tm2Code": "TM2-005",
+    "tm2Term": "Cough",
+    "icd11Code": "MD12",
+    "icd11Term": "Cough"
+  }
+]
